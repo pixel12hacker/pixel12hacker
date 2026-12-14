@@ -4,23 +4,23 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F2FE&center=true&vCenter=true&width=750&lines=Junior+Developer+%F0%9F%92%BB;Electrical+Engineer+%E2%9A%A1;Software+Engineer+%F0%9F%9A%80;Building+at+the+intersection+of+hardware+and+software." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F2FE&center=true&vCenter=true&width=750&lines=Junior+Developer;Electrical+Engineer;Software+Engineer;Building+at+the+intersection+of+hardware+and+software." alt="Typing SVG" />
   </a>
 </div>
 
 <br/>
 
-### 👨‍💻 About Me
+### About Me
 
 Hi! I'm a **Junior Developer**, **Electrical Engineer**, and **Software Engineer**. I love connecting physical hardware with modern software solutions—from microcontrollers and circuits to full-featured web and backend systems.
 
-- ⚡ **Hardware & Embedded:** Circuit design, microcontrollers (ESP32, Arduino, STM32), RF/IR communication, and IoT systems.
-- 💻 **Software Engineering:** Writing clean, efficient code, automation, web development, and backend architectures.
-- 🌱 **Currently Exploring:** Learning new technologies, building personal projects, and growing across both engineering and development.
+- **Hardware & Embedded:** Circuit design, microcontrollers (ESP32, Arduino, STM32), RF/IR communication, and IoT systems.
+- **Software Engineering:** Writing clean, efficient code, automation, web development, and backend architectures.
+- **Currently Exploring:** Learning new technologies, building personal projects, and growing across both engineering and development.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### Tech Stack & Tools
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,py,js,ts,html,css,php,bash,arduino,linux,git,vscode,docker&perline=7" />
@@ -28,7 +28,7 @@ Hi! I'm a **Junior Developer**, **Electrical Engineer**, and **Software Engineer
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=pixel12hacker&theme=tokyonight&hide_border=true" />
@@ -37,7 +37,7 @@ Hi! I'm a **Junior Developer**, **Electrical Engineer**, and **Software Engineer
 
 ---
 
-### 🐍 Contribution Graph
+### Contribution Graph
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
