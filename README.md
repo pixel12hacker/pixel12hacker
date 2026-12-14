@@ -12,7 +12,7 @@
 
 ### 👨‍💻 About Me
 
-Hi! I'm a passionate **Junior Developer**, **Electrical Engineer**, and **Software Engineer**. I love connecting physical hardware with modern software solutions—from microcontrollers and circuits to full-featured web and backend systems.
+Hi! I'm a **Junior Developer**, **Electrical Engineer**, and **Software Engineer**. I love connecting physical hardware with modern software solutions—from microcontrollers and circuits to full-featured web and backend systems.
 
 - ⚡ **Hardware & Embedded:** Circuit design, microcontrollers (ESP32, Arduino, STM32), RF/IR communication, and IoT systems.
 - 💻 **Software Engineering:** Writing clean, efficient code, automation, web development, and backend architectures.
@@ -31,14 +31,14 @@ Hi! I'm a passionate **Junior Developer**, **Electrical Engineer**, and **Softwa
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=FELHASZNALONEVED&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FELHASZNALONEVED&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=pixel12hacker&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pixel12hacker&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=FELHASZNALONEVED&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=pixel12hacker&theme=tokyonight&hide_border=true" />
 </div>
 
 ---
@@ -50,20 +50,6 @@ Hi! I'm a passionate **Junior Developer**, **Electrical Engineer**, and **Softwa
 </div>
 
 ---
-
-### 📫 Connect With Me
-
-<div align="center">
-  <a href="mailto:example@email.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/FELHASZNALONEVED">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://yourportfolio.com">
-    <img src="https://img.shields.io/badge/Portfolio-00F2FE?style=for-the-badge&logo=google-chrome&logoColor=black" />
-  </a>
-</div>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:00f2fe&height=120&section=footer" width="100%" />
